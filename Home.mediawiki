@@ -1,0 +1,30 @@
+Welcome to the Picklez wiki!
+
+JSON File Structure:
+
+
+  {"teamName": "Picklez",
+  "version": 1.0,
+  "indexUID": 2,
+  "File List": [
+    {
+      "id": 0,
+      "path": "C:\\Users",
+      "name": "test.txt",
+      "lastUpdate": 42314,
+      "words": [
+        "Apple",
+        "Pie"
+      ]
+    },
+    {
+      "id": 1,
+      "path": "C:\\Users",
+      "name": "test.txt",
+      "lastUpdate": 42314,
+      "words": [
+        "Apple",
+        "Pie"
+      ]
+    }
+  ]}
