@@ -3,9 +3,10 @@ Welcome to the Picklez wiki!
 JSON File Structure:
 
 
-  {"teamName": "Picklez",
-  "version": 1.0,
-  "indexUID": 2,
+
+  {"Team Name": "Picklez",
+  "Version": 1.0,
+  "Index UID": 2,
   "File List": [
     {
       "id": 0,
